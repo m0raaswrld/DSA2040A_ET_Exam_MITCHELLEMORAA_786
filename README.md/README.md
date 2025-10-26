@@ -64,7 +64,7 @@ A summary of the engineered features, based on 9,248 country-year observations, 
 The following histogram illustrates the distribution of the `average_coverage` metric across all country-year observations: 
 The visual analysis of the distribution confirms a strong **positive skew** towards high coverage:
 
-![alt text](ET_Exam_MitchelleMoraa_786/1.jpg)
+![alt text](../plots/histogram.jpg)
 
 * **High Coverage Dominance:** The **High** coverage tier (91-100%) accounts for over **82%** of all 9,248 records. This signifies a substantial global public health success in achieving and maintaining high routine immunization rates.
 * **Medium Coverage:** Approximately **17%** of observations fall within the **Medium** tier (76-90%). These regions represent targets for moderate intervention to push coverage into the High tier.
@@ -83,4 +83,4 @@ The longitudinal trend analysis reveals critical phases in global immunization e
 | **2020–2021** | **Sharp Dip** | Direct consequence of COVID-19 pandemic disruptions, diverting resources and interrupting routine health services globally. | Emphasized the critical need for resilient, crisis-proof health systems. |
 | **2022–2025** | **Recovery** | Characterized by catch-up immunization campaigns aiming to restore pre-pandemic coverage levels. | Future efforts must prioritize **equity** by focusing on fragile and low-income regions to prevent future health crises. |
 
-![alt text](ET_Exam_MitchelleMoraa_786/2.jpg)
+![alt text](../plots/time_series_line_plot.jpg)
